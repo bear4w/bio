@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there, you call me bear.
 
 # about me
 
